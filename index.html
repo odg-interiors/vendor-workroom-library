@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Vendor/Workroom Directory</title>
+<title>Vendor/Workroom Library</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
@@ -262,7 +262,7 @@
 <body>
 <div id="loginGate">
   <div class="login-card">
-    <h1 style="font-size:24px; margin:0 0 4px;">Vendor/Workroom Directory</h1>
+    <h1 style="font-size:24px; margin:0 0 4px;">Vendor/Workroom Library</h1>
     <p style="color:var(--ink-soft); font-size:14px; margin:0 0 20px;">Sign in with the team login to continue.</p>
     <div class="field">
       <label for="login-email">Email</label>
@@ -282,7 +282,7 @@
     <button class="clear-link" id="signOutBtn" style="background:none; border:none; cursor:pointer;">Sign out</button>
   </div>
   <p class="eyebrow">Team resource · shared with everyone on this link</p>
-  <h1>Vendor/Workroom Directory</h1>
+  <h1>Vendor/Workroom Library</h1>
 
   <div class="toolbar">
     <div class="search-wrap">
@@ -630,7 +630,7 @@
       await withTimeout(window.storage.set('vendors', JSON.stringify(vendors), true), 6000, 'Save');
     }catch(e){
       console.error('Storage error', e);
-      alert('Your change is showing on screen, but saving to the shared directory failed or timed out. Please check your connection and try again, or your change may not stick for others.');
+      alert('Your change is showing on screen, but saving to the shared library failed or timed out. Please check your connection and try again, or your change may not stick for others.');
     }
   }
 
@@ -1033,7 +1033,7 @@
       content.innerHTML = `
         <div class="empty-state">
           <h2>No vendors yet</h2>
-          <p>Add your first vendor to start building the directory.</p>
+          <p>Add your first vendor to start building the library.</p>
           <button class="btn btn-primary" id="emptyAddBtn">+ Add vendor</button>
         </div>`;
       el('emptyAddBtn').addEventListener('click', openAddModal);
